@@ -1,0 +1,7 @@
+{
+  "name": "SketchStreak",
+  "description": "Build a daily drawing habit with Duolingo-style streaks, creative prompts, and progress tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
